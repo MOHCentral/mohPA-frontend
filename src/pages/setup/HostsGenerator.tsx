@@ -65,12 +65,15 @@ export const HostsGenerator: React.FC = () => {
     if (selectedGames.mohpa) {
       lines.push(
         '# Medal of Honor: Pacific Assault',
+        `${ip.padEnd(16)} masterserver.mohpa.net`,
         `${ip.padEnd(16)} mohpa.fesl.ea.com`,
         `${ip.padEnd(16)} mohpa.theater.ea.com`,
         `${ip.padEnd(16)} eagames.fesl.ea.com`,
         `${ip.padEnd(16)} mohpa-server.theater.ea.com`,
         `${ip.padEnd(16)} medalofhonor.ea.com`,
         `${ip.padEnd(16)} mohpa.ea.com`,
+        `${ip.padEnd(16)} www.mohaa.ea.com`,
+        `${ip.padEnd(16)} mohaa.ea.com`,
         `${'127.0.0.1'.padEnd(16)} demangler.ea.com`,
         '',
         '# GameSpy Presence / Browser (served by mohPA, not OpenSpy)',
@@ -81,6 +84,7 @@ export const HostsGenerator: React.FC = () => {
         `${ip.padEnd(16)} motd.fesl.ea.com`,
         `${ip.padEnd(16)} mohpa.available.fesl.ea.com`,
         `${ip.padEnd(16)} mohpa.master.fesl.ea.com`,
+        `${ip.padEnd(16)} mohpa.gamestats.fesl.ea.com`,
         `${ip.padEnd(16)} mohpa.ms1.fesl.ea.com`,
         `${ip.padEnd(16)} mohpa.ms2.fesl.ea.com`,
         `${ip.padEnd(16)} mohpa.ms3.fesl.ea.com`,
@@ -94,6 +98,7 @@ export const HostsGenerator: React.FC = () => {
         `${ip.padEnd(16)} motd.gamespy.com`,
         `${ip.padEnd(16)} mohpa.available.gamespy.com`,
         `${ip.padEnd(16)} mohpa.master.gamespy.com`,
+        `${ip.padEnd(16)} mohpa.gamestats.gamespy.com`,
         `${ip.padEnd(16)} gpcm.openspy.net`,
         `${ip.padEnd(16)} gpsp.openspy.net`,
         `${ip.padEnd(16)} peerchat.openspy.net`,
@@ -101,6 +106,7 @@ export const HostsGenerator: React.FC = () => {
         `${ip.padEnd(16)} motd.openspy.net`,
         `${ip.padEnd(16)} mohpa.available.openspy.net`,
         `${ip.padEnd(16)} mohpa.master.openspy.net`,
+        `${ip.padEnd(16)} mohpa.gamestats.openspy.net`,
         ''
       );
     }

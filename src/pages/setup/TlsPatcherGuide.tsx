@@ -34,9 +34,9 @@ export const TlsPatcherGuide: React.FC = () => {
       originalBytes: '85 C0 7D 0C C7 86 18 01 (JGE +0xC check EA CA)',
       patchedBytes: '85 C0 EB 0C C7 86 18 01 (JMP +0xC bypass EA CA)',
       instructions: [
-        'Confirm you have official MOHPA v1.2 (GOG, Origin/EA App, or retail disc + EA 1.2 patch).',
+        'Confirm you have official DRM-free MOHPA v1.2 (GOG, Origin/EA App, or unpacked v1.2). Retail CD/DVD v1.2 uses SafeDisc DRM (encrypted on disk, blocked on Windows 10/11) and requires an unpacked/DRM-free v1.2 mohpa.exe.',
         'Extract the zip contents directly into your game folder containing mohpa.exe.',
-        'Run Patch-MOHPA.bat (creates mohpa.exe.bak and patches mohpa.exe automatically).',
+        'Run Patch-MOHPA.bat (right-click -> Run as administrator if installed under C:\\Program Files (x86); creates mohpa.exe.bak and patches mohpa.exe).',
         'Fully quit the game (and Wine), relaunch mohpa.exe, and log in under Multiplayer with your mohPA account.',
       ],
     },
@@ -77,9 +77,9 @@ export const TlsPatcherGuide: React.FC = () => {
                 Instructions
               </h5>
               <ol className="list-decimal list-inside space-y-1.5 text-ink text-[11px]">
-                <li>Confirm you have official <strong className="text-cyan-300">v1.2</strong> (GOG, Origin/EA App, or retail disc + EA 1.2 patch).</li>
+                <li>Confirm you have official DRM-free <strong className="text-cyan-300">v1.2</strong> (GOG, Origin/EA App, or unpacked v1.2). Retail CD/DVD v1.2 uses SafeDisc DRM (encrypted on disk and blocked on Windows 10/11) and requires an unpacked/DRM-free v1.2 <code className="text-cyan-300">mohpa.exe</code>.</li>
                 <li>Extract the zip contents directly into your game folder containing <code className="text-cyan-300">mohpa.exe</code>.</li>
-                <li>Run <code className="text-cyan-300">Patch-MOHPA.bat</code> (creates <code className="text-ink-muted">mohpa.exe.bak</code>, then applies the patch).</li>
+                <li>Run <code className="text-cyan-300">Patch-MOHPA.bat</code> (right-click &rarr; <strong>Run as administrator</strong> if installed under <code className="text-ink-muted">C:\Program Files (x86)</code>; creates <code className="text-ink-muted">mohpa.exe.bak</code>, then applies the patch).</li>
                 <li>Fully quit the game (check Task Manager), relaunch <code className="text-cyan-300">mohpa.exe</code>, and log in under <strong>Multiplayer</strong> with your mohPA account.</li>
               </ol>
             </div>
